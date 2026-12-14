@@ -45,6 +45,8 @@ UTF-8 with a byte-order mark, comma separated, one header row.
 
 > Nawafith (2026). Syrian Official Gazette records: companies and decrees, December 2024 to October 2026. Zenodo. https://doi.org/10.5281/zenodo.24122383
 
-The live counts and method are at https://gov.nawafith.net/en/numbers. Also on [Zenodo](https://doi.org/10.5281/zenodo.24122383), [GitHub](https://github.com/karam2022/nawafith-gazette-data), [Hugging Face](https://huggingface.co/datasets/Zendetta/nawafith-gazette-data) and [Kaggle](https://www.kaggle.com/datasets/karamalhamad/syria-official-gazette-companies-and-decrees).
+That DOI is version 1, the two files in this repository. Version 2 (14 December 2026) adds the Part 1 index of 3,349 instruments, 2022 to 2026, and a founding-date correction to 22 company records. To cite the dataset as a whole, use https://doi.org/10.5281/zenodo.24122382, which always resolves to the latest version.
+
+The live counts and method are at https://gov.nawafith.net/en/numbers. Also on [Zenodo](https://doi.org/10.5281/zenodo.24122382), [GitHub](https://github.com/karam2022/nawafith-gazette-data), [Hugging Face](https://huggingface.co/datasets/nawafith/nawafith-gazette-data) and [Kaggle](https://www.kaggle.com/datasets/karamalhamad/syria-official-gazette-companies-and-decrees).
 
 Corrections: see https://gov.nawafith.net/en/access
